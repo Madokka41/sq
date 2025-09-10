@@ -1,0 +1,14 @@
+/* GLOBAL */
+@use "./base/variables.scss";
+@forward "./base/global.scss";
+@forward "./base/fonts.scss";
+
+/* BLOCKS */
+@forward "./blocks/header.scss";
+@forward "./blocks/button.scss";
+@forward "./blocks/hero.scss";
+@forward "./blocks/partners.scss";
+@forward "./blocks/services.scss";
+@forward "./blocks/advantages.scss";
+@forward "./blocks/reviews.scss";
+@forward "./blocks/faq.scss";
